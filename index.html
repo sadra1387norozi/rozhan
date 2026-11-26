@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>برای روژان</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@400;600&display=swap">
+<style>
+:root{--bg:#ffe8f0;--ink:#3a1022;--rose:#e8588a;--petal:#ffc2d6;--herb:#2f5d3a;--tomato:#d93a2b;--card:#fff7fa;--line:#3a1022;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d0a14;--ink:#ffe8f0;--rose:#ff7fa8;--petal:#6b2442;--herb:#7fc08e;--tomato:#ff6b58;--card:#2a1020;--line:#ffe8f0}}
+:root[data-theme="dark"]{--bg:#1d0a14;--ink:#ffe8f0;--rose:#ff7fa8;--petal:#6b2442;--herb:#7fc08e;--tomato:#ff6b58;--card:#2a1020;--line:#ffe8f0}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Vazirmatn",Tahoma,sans-serif;line-height:1.9;font-size:17px;overflow-x:hidden}
+main{max-width:560px;margin:0 auto;padding:0 20px 60px}
+h1,h2{font-family:"Lalezar","Vazirmatn",Tahoma,sans-serif;font-weight:400;line-height:1.3;margin:0}
+section{padding:44px 0 8px}
+h2{font-size:30px;margin-bottom:10px}
+h1{font-size:80px;color:var(--rose);margin:0}
+.hero{text-align:center;padding-top:30px}
+.hero .cat{width:210px;margin:0 auto;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.cat svg{width:100%;height:auto;display:block;overflow:visible}
+.tail{transform-origin:104px 140px;animation:wag 1.8s ease-in-out infinite alternate}
+@keyframes wag{from{transform:rotate(-8deg)}to{transform:rotate(14deg)}}
+.eyes{transform-origin:70px 68px;animation:blink 4.5s infinite}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.gl{transform-box:fill-box;transform-origin:center}
+.hop{animation:hop .6s ease-out 2}
+@keyframes hop{50%{transform:translateY(-22px)}}
+.bubble{position:relative;background:var(--card);border:3px solid var(--line);border-radius:18px;padding:8px 14px;font-size:16px;line-height:1.8}
+.bubble::after{content:"";position:absolute;bottom:-11px;right:26px;width:16px;height:16px;background:var(--card);border-right:3px solid var(--line);border-bottom:3px solid var(--line);transform:rotate(45deg)}
+.hero .bubble{max-width:30ch;margin:18px auto 22px}
+.hero .bubble::after{right:50%;margin-right:-8px;bottom:auto;top:-11px;transform:rotate(225deg)}
+.guide{display:flex;align-items:flex-end;gap:12px;margin:10px 0 18px}
+.guide .cat{width:82px;flex:none}
+.guide .bubble{flex:1}
+.guide .bubble::after{bottom:14px;right:-11px;transform:rotate(-45deg)}
+.promise{border-right:5px solid var(--rose);padding:2px 16px;margin:14px 0}
+.promise b{display:block}
+.row{display:flex;gap:12px;margin-top:14px}
+.pick{flex:1;border:3px solid var(--line);background:var(--card);color:var(--ink);border-radius:18px;padding:16px 8px;font:inherit;font-size:18px;cursor:pointer;transition:transform .15s,background .15s}
+.pick:active{transform:scale(.96)}
+.pick[aria-pressed="true"]{background:var(--petal)}
+.pick:focus-visible,.bag:focus-visible,.btn:focus-visible,.hero .cat:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.food{font-size:76px;line-height:1;text-align:center;margin-top:18px;min-height:76px}
+.food.pop{animation:pop .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{from{transform:scale(.2) rotate(-30deg)}to{transform:none}}
+.say{min-height:3.8em;margin-top:10px}
+.ring{background:var(--card);border:3px solid var(--line);border-radius:22px;padding:20px 12px 14px;text-align:center}
+.arena{direction:ltr;display:flex;align-items:flex-end;justify-content:center;gap:6px}
+.arena .cat{width:150px}
+.arena .gl-r{transition:none}
+.jab .gl-r{animation:jab .35s ease-out}
+@keyframes jab{40%{transform:translate(58px,-38px) scale(1.25)}}
+.bag{background:none;border:0;cursor:pointer;transform-origin:50% 0;color:var(--ink);padding:0}
+.bag svg{width:96px;height:190px;display:block}
+.bag.hit{animation:swing .55s ease-out}
+@keyframes swing{0%{transform:rotate(0)}25%{transform:rotate(-14deg)}60%{transform:rotate(8deg)}100%{transform:rotate(0)}}
+.count{font-family:"Lalezar",Tahoma,sans-serif;font-size:26px;color:var(--tomato);margin-top:8px}
+.final{text-align:center}
+.final .guide{justify-content:center}
+.btn{display:inline-block;border:3px solid var(--line);background:var(--rose);color:#fff;font:inherit;font-size:18px;padding:10px 22px;border-radius:999px;cursor:pointer;margin:6px}
+.btn.soft{background:transparent;color:var(--ink)}
+.sign{margin-top:28px;opacity:.75;font-size:15px}
+.petal{position:fixed;top:-30px;width:16px;height:22px;background:var(--rose);border-radius:0 100% 0 100%;pointer-events:none;z-index:9;opacity:.9;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(var(--rot))}}
+@media (prefers-reduced-motion:reduce){.tail,.eyes,.hop,.jab .gl-r,.bag.hit,.food.pop{animation:none}.petal{display:none}}
+</style>
+</head>
+<body>
+<main>
+
+<section class="hero">
+  <div class="cat" id="heroCat" role="button" tabindex="0" aria-label="گربه؛ بزن تا حرف بزنه"></div>
+  <div class="bubble" id="heroSay" aria-live="polite">میو! سلام روژان. من نگهبان این صفحه‌ام. بزن روی من.</div>
+  <h1>روژان</h1>
+  <p>این صفحه فقط برای توئه. بدون فشار، بدون عجله، و پر از چیزهایی که دوستشون داری.</p>
+</section>
+
+<section>
+  <h2>چیزی که قول می‌دم</h2>
+  <div class="guide"><div class="cat" data-cat></div><div class="bubble">میو؛ اعتماد با سایت ساخته نمی‌شه. با رفتار ساخته می‌شه. پس فقط قولی می‌دم که بشه نگهش داشت.</div></div>
+  <div class="promise"><b>راستش رو می‌گم.</b> حتی وقتی شنیدنش خوشایند نباشه.</div>
+  <div class="promise"><b>هل نمی‌دم.</b> هر سرعتی که تو بخوای، همونه.</div>
+  <div class="promise"><b>سؤال‌هات رو جدی می‌گیرم.</b> شک داشتنت حقه، و جوابش با منه.</div>
+</section>
+
+<section>
+  <h2>یه انتخاب سخت</h2>
+  <div class="guide"><div class="cat" data-cat></div><div class="bubble">اگه قرار بود با هم شام بخوریم، کدوم؟ (من فقط ماهی می‌خورم، ولی نظرم مهم نیست.)</div></div>
+  <div class="row">
+    <button class="pick" data-k="g" aria-pressed="false">قورمه‌سبزی</button>
+    <button class="pick" data-k="p" aria-pressed="false">پیتزا</button>
+  </div>
+  <div class="food" id="food" aria-hidden="true"></div>
+  <p class="say" id="say" aria-live="polite"></p>
+</section>
+
+<section>
+  <h2>راند اول</h2>
+  <p>دلشوره و شک رو بزن. هر وقت لازم شد، حق داری. گربهٔ بوکسور هم کمکت می‌کنه.</p>
+  <div class="ring">
+    <div class="arena" id="arena">
+      <div class="cat" id="ringCat"></div>
+      <button class="bag" id="bag" aria-label="کیسه بوکس؛ بزن">
+        <svg viewBox="0 0 96 190" aria-hidden="true">
+          <line x1="48" y1="0" x2="48" y2="30" stroke="currentColor" stroke-width="4"/>
+          <rect x="14" y="30" width="68" height="150" rx="30" fill="#d93a2b" stroke="currentColor" stroke-width="4"/>
+          <rect x="14" y="80" width="68" height="14" fill="#fff" opacity=".85"/>
+          <text x="48" y="140" text-anchor="middle" font-size="22" fill="#fff" font-family="Tahoma,sans-serif">شک</text>
+        </svg>
+      </button>
+    </div>
+    <div class="count" id="count">۰ مشت</div>
+    <p class="say" id="bagmsg" aria-live="polite" style="margin-bottom:0">روی کیسه بزن.</p>
+  </div>
+</section>
+
+<section class="final">
+  <h2>و یه سؤال کوچیک</h2>
+  <div class="guide"><div class="cat" id="endCat"></div><div class="bubble">یه قهوه یا پیتزا، تو یه جای شلوغ و امن، هر وقت تو راحتی.</div></div>
+  <p>جواب «نه» یا «هنوز زوده» هم جواب درستیه.</p>
+  <button class="btn" id="yes">باشه، فکر می‌کنم</button>
+  <button class="btn soft" id="no">هنوز زوده</button>
+  <p class="say" id="end" aria-live="polite"></p>
+  <p class="sign">با احترام، صدرا</p>
+</section>
+
+</main>
+<script>
+(function(){
+  var CAT='<svg viewBox="0 0 140 160" role="img" aria-label="گربهٔ بوکسور">'+
+  '<path class="tail" d="M104 140c32 4 40-28 20-50" fill="none" stroke="#ffb067" stroke-width="13" stroke-linecap="round"/>'+
+  '<ellipse cx="70" cy="124" rx="36" ry="32" fill="#ffb067"/>'+
+  '<path d="M33 46L36 6 66 28Z M107 46L104 6 74 28Z" fill="#ffb067"/>'+
+  '<path d="M40 38l2-18 14 10Z M100 38l-2-18-14 10Z" fill="#ff9fc0"/>'+
+  '<circle cx="70" cy="68" r="40" fill="#ffb067"/>'+
+  '<path d="M70 30v14M58 33l3 11M82 33l-3 11" stroke="#d9823a" stroke-width="4" stroke-linecap="round"/>'+
+  '<g class="eyes"><ellipse cx="54" cy="68" rx="5.5" ry="8" fill="#3a1022"/><ellipse cx="86" cy="68" rx="5.5" ry="8" fill="#3a1022"/><circle cx="56" cy="64" r="2" fill="#fff"/><circle cx="88" cy="64" r="2" fill="#fff"/></g>'+
+  '<path d="M65 80h10l-5 6Z" fill="#e8588a"/>'+
+  '<path d="M70 86q-6 8-13 3M70 86q6 8 13 3" fill="none" stroke="#3a1022" stroke-width="2.5" stroke-linecap="round"/>'+
+  '<path d="M44 82l-24-4M44 88l-24 4M96 82l24-4M96 88l24 4" stroke="#3a1022" stroke-width="2" stroke-linecap="round"/>'+
+  '<ellipse cx="116" cy="28" rx="8" ry="3.5" fill="#2f5d3a" transform="rotate(25 116 28)"/>'+
+  '<circle cx="102" cy="24" r="11" fill="#ff7fa8"/><path d="M102 24c4-2 6 3 2 5s-9-2-8-8" stroke="#b83366" stroke-width="2.5" fill="none"/>'+
+  '<g class="gl gl-l"><circle cx="34" cy="124" r="16" fill="#d93a2b"/><rect x="26" y="136" width="16" height="9" rx="3" fill="#fff"/></g>'+
+  '<g class="gl gl-r"><circle cx="106" cy="124" r="16" fill="#d93a2b"/><rect x="98" y="136" width="16" height="9" rx="3" fill="#fff"/></g>'+
+  '</svg>';
+  document.querySelectorAll(".cat").forEach(function(e){e.innerHTML=CAT});
+
+  var fa=function(n){return String(n).replace(/\d/g,function(d){return "۰۱۲۳۴۵۶۷۸۹"[d]})};
+  var still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+
+  function petals(n){
+    if(still)return;
+    var cols=["#e8588a","#ff9fc0","#ffc2d6"];
+    for(var i=0;i<n;i++){
+      var p=document.createElement("span");p.className="petal";
+      p.style.right=Math.random()*100+"%";
+      p.style.background=cols[i%3];
+      p.style.setProperty("--dx",(Math.random()*160-80)+"px");
+      p.style.setProperty("--rot",(Math.random()*720-360)+"deg");
+      p.style.animationDuration=(4+Math.random()*3)+"s";
+      p.style.animationDelay=(Math.random()*1.2)+"s";
+      document.body.appendChild(p);
+      setTimeout(function(x){x.remove()},8500,p);
+    }
+  }
+  petals(18);
+
+  var hero=document.getElementById("heroCat"),hs=document.getElementById("heroSay"),hi=0;
+  var lines=["میو! دو بار نگاهم کردی. معلومه سلیقه داری.","من ۹ زندگی دارم. صاحابم فقط یه فرصت می‌خواد.","گل رزی که رو گوشمه، برای توئه.","می‌دونی بوکس رو از من یاد گرفته؟ نه، دروغ گفتم. راستگویی اولویته.","پایین‌تر یه کیسه بوکس هست. ازش نترس، فقط دلشوره‌هات توشن."];
+  function talk(){hs.textContent=lines[hi%lines.length];hi++;hero.classList.remove("hop");void hero.offsetWidth;hero.classList.add("hop");}
+  hero.addEventListener("click",talk);
+  hero.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();talk();}});
+
+  var say=document.getElementById("say"),food=document.getElementById("food");
+  var msgs={g:["🍲","قورمه‌سبزی؛ انتخاب کسی که سخت‌گیره و سلیقه داره. من سبزی رو درست سرخ نمی‌کنم، ولی ظرف‌ها با من."],
+            p:["🍕","پیتزا؛ ساده، صادقانه و بدون تعارف. پنیر زیاد سفارش می‌دم، و اگه خواستی نصف نصف می‌کنیم."]};
+  var btns=document.querySelectorAll(".pick");
+  btns.forEach(function(b){b.addEventListener("click",function(){
+    btns.forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+    var m=msgs[b.dataset.k];
+    food.textContent=m[0];food.classList.remove("pop");void food.offsetWidth;food.classList.add("pop");
+    say.textContent=m[1];
+  })});
+
+  var bag=document.getElementById("bag"),arena=document.getElementById("arena"),n=0;
+  var steps={1:"آفرین، ادامه بده.",3:"حس می‌کنی سبک‌تر شدی؟",5:"خوبه. دلشوره رو زدی، نه آدم‌ها رو.",8:"یه مشت دیگه، ناک‌اوت نزدیکه.",10:"ناک‌اوت! شک شکست خورد. بریم سراغ حرف‌های خوب."};
+  bag.addEventListener("click",function(){
+    n++;
+    document.getElementById("count").textContent=fa(n)+" مشت";
+    arena.classList.remove("jab");bag.classList.remove("hit");void arena.offsetWidth;
+    arena.classList.add("jab");bag.classList.add("hit");
+    if(steps[n])document.getElementById("bagmsg").textContent=steps[n];
+    if(n===10)petals(26);
+  });
+
+  var end=document.getElementById("end"),ec=document.getElementById("endCat");
+  document.getElementById("yes").addEventListener("click",function(){
+    end.textContent="ممنون که فرصت می‌دی. هر جا و هر وقت تو بگی، من اونجام.";
+    ec.classList.remove("hop");void ec.offsetWidth;ec.classList.add("hop");petals(40);
+  });
+  document.getElementById("no").addEventListener("click",function(){
+    end.textContent="کاملاً درکت می‌کنم. عجله‌ای نیست، و ممنون که صادق بودی.";
+  });
+})();
+</script>
+</body>
+</html>
